@@ -1,0 +1,8 @@
+{
+  "app_label": "口袋工头",
+  "cb_product": "agentboss",
+  "face_agents": null,
+  "keystore": "clients/android/keystores/agentboss.keystore",
+  "version_code": 215,
+  "version_name": "0.12.10"
+}
